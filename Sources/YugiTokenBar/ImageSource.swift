@@ -2,7 +2,7 @@ import Foundation
 
 enum ImageSource {
     /// passcode → 공식 오버프레임(Yugipedia "Extended art") 이미지. 워터마크(SAMPLE) 없는 실물 스캔·공식 이미지만.
-    /// 131팩(정규 부스터·듀얼리스트 팩)에 든 오버프레임 26종 전부(2026-10-28 Yugipedia 목록 기준). 카드별 출처는 docs/sources.md. 같은 카드를 `Balance.overframeCopies` 장 모으면 해금(`Game.unlockOverframe`).
+    /// 131팩(정규 부스터·듀얼리스트 팩)에 든 오버프레임 30종 전부(2026-12-28 Yugipedia 목록 기준). 카드별 출처는 docs/sources.md. 같은 카드를 `Balance.overframeCopies` 장 모으면 해금(`Game.unlockOverframe`).
     /// ponytail: 손으로 고른 표. 새 오버프레임이 나오면 Card Gallery 의 `-EA`·LOSP 등 파일을 확인해 한 줄 추가한다(docs/sources.md 표도).
     static let overframe: [Int: String] = [
         35952884: "https://ms.yugipedia.com//e/e7/ShootingQuasarDragon-RA05-EN-UR-1E-EA.png",
@@ -22,6 +22,10 @@ enum ImageSource {
         17242022: "https://ms.yugipedia.com//8/82/RedEyesBlackDragonExceed-BETB-EN-UR-1E-EA.png",
         79791695: "https://ms.yugipedia.com//b/b7/CXyzHopeChaosBarianDragon-BETB-EN-UR-1E-EA.png",
         90960358: "https://ms.yugipedia.com//e/e9/ToonDarkMagicianGirl-RV01-JP-ScR.png",
+        47910940: "https://ms.yugipedia.com//d/da/MarincessGreatBubbleReef-RV02-JP-ScR.png",
+        20934852: "https://ms.yugipedia.com//7/7b/MarincessAquaArgonaut-RV02-JP-ScR.png",
+        35871958: "https://ms.yugipedia.com//b/bd/GhostrickFestival-RV02-JP-ScR.png",
+        56532353: "https://ms.yugipedia.com//d/d2/NeoBlueEyesUltimateDragon-MVB1-JP-UR-EA.png",
         // Yugipedia 에 워터마크 판뿐인 카드는 일본 카드숍(카드러시·블루래빗) 상품 스캔
         82344137: "https://www.cardrush.jp/data/cardrush/product/CORI_OF_260424_1.jpg",
         44001993: "https://www.cardrush.jp/data/cardrush/product/CORI_OF_260424_2.jpg",

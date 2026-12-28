@@ -1,5 +1,9 @@
 # Patch notes
 
+## 0.6.11 — 2026-12-28
+**✨ New features**
+- Four more cards can unlock official over-frame art: Marincess Great Bubble Reef, Marincess Aqua Argonaut, Ghostrick Festival, and Neo Blue-Eyes Ultimate Dragon.
+
 ## 0.6.10 — 2026-11-23
 **⚖️ Balance**
 - Coins and free cards now build up at the old pace even though the same work takes fewer tokens: 1 coin now costs 7,500 tokens instead of 10,000, and a free card 7.5M tokens instead of 10M.
